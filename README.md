@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧅 Bawang Gemuk
+# 🧅 Bawang Merah
 
 ### Portal Bawang Merah — Menghubungkan Petani dengan Pasar
 
@@ -21,7 +21,7 @@
 
 ## ✨ Tentang Project
 
-**Bawang Gemuk** adalah portal web yang menghubungkan petani bawang merah dengan pasar — menyediakan informasi produk, harga terkini, edukasi varietas benih, dan kanal komunikasi untuk kemitraan.
+**Bawang Portal** adalah portal web yang menghubungkan petani bawang merah dengan pasar — menyediakan informasi produk, harga terkini, edukasi varietas benih, dan kanal komunikasi untuk kemitraan.
 
 Dibangun dengan **Laravel 13**, **Tailwind CSS 4**, dan **MySQL** — responsive, cepat, dan mudah dikelola lewat panel admin.
 
